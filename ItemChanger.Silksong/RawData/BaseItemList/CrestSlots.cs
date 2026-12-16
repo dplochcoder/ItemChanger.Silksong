@@ -13,6 +13,7 @@ internal static partial class BaseItemList
      * Witch - start: 1 red, 1 blue, 0 yellow, 1 silk. unlock: 1 red, 2 blue, 0 yellow, 0 silk.
      * Architect - start: 3 red, 0 blue, 0 yellow, 0 silk. unlock: 0 red, 2 blue, 2 yellow, 0 silk.
      * Shaman - start: 0 red, 0 blue, 0 yellow, 3 silk. unlock: 0 red, 2 blue, 0 yellow, 0 silk.
+     * Seafarer - start: 1 red, 1 blue, 1 yellow, 1 silk. unlock: 1 red, 1 blue, 1 yellow, 0 silk.
     */
     public static Item Crest_Slot__Hunter__Red_Tool => CrestSlotUnlockItem.Create(
         name: ItemNames.Crest_Slot__Hunter__Red_Tool,
@@ -105,4 +106,16 @@ internal static partial class BaseItemList
     public static Item Crest_Slot__Shaman__Silk_Skill => CrestSlotUnlockItem.Create(
         name: ItemNames.Crest_Slot__Shaman__Silk_Skill,
         crestID: "Spell", toolType: ToolItemType.Skill);
+
+    public static Item Crest_Slot__Seafarer__Red_Tool => CrestSlotUnlockItem.Create(
+        name: ItemNames.Crest_Slot__Seafarer__Red_Tool,
+        crestID: "Seafarer", toolType: ToolItemType.Red);
+
+    public static Item Crest_Slot__Seafarer__Blue_Tool => CrestSlotUnlockItem.Create(
+        name: ItemNames.Crest_Slot__Seafarer__Blue_Tool,
+        crestID: "Seafarer", toolType: ToolItemType.Blue);
+
+    public static Item Crest_Slot__Seafarer__Yellow_Tool => CrestSlotUnlockItem.Create(
+        name: ItemNames.Crest_Slot__Seafarer__Yellow_Tool,
+        crestID: "Seafarer", toolType: ToolItemType.Yellow);
 }

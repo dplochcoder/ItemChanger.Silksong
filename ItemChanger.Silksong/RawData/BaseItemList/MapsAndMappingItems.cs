@@ -1,6 +1,5 @@
 ﻿using ItemChanger.Items;
 using ItemChanger.Silksong.Items;
-using ItemChanger.Silksong.Serialization;
 using ItemChanger.Silksong.Serialization.SpecialSprites;
 using ItemChanger.Silksong.UIDefs;
 
@@ -44,6 +43,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Blasted_Steps_Map
         }
     };
+
     public static Item Choral_Chambers_Map => new PDBoolItem
     {
         Name = ItemNames.Choral_Chambers_Map,
@@ -55,6 +55,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Choral_Chambers_Map
         }
     };
+
     public static Item Cogwork_Core_Map => new PDBoolItem
     {
         Name = ItemNames.Cogwork_Core_Map,
@@ -66,6 +67,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Cogwork_Core_Map
         }
     };
+
     public static Item Cradle_Map => new PDBoolItem
     {
         Name = ItemNames.Cradle_Map,
@@ -88,6 +90,18 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Deep_Docks_Map
         }
     };
+    public static Item Drowned_Depths_Map => new PDBoolItem
+    {
+        Name = ItemNames.Drowned_Depths_Map,
+        BoolName = nameof(PlayerData.HasBayKelpForestMap),
+        UIDef = new MsgUIDef
+        {
+            Name = BaseLanguageStrings.Drowned_Depths_Map_Name,
+            ShopDesc = null!,
+            Sprite = BaseAtlasSprites.Drowned_Depths_Map
+        }
+    };
+
     public static Item Far_Fields_Map => new PDBoolItem
     {
         Name = ItemNames.Far_Fields_Map,
@@ -99,6 +113,18 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Far_Fields_Map
         }
     };
+    public static Item Gamorga_Map => new PDBoolItem
+    {
+        Name = ItemNames.Gamorga_Map,
+        BoolName = nameof(PlayerData.HasBlueIslandMap),
+        UIDef = new MsgUIDef
+        {
+            Name = BaseLanguageStrings.Gamorga_Map_Name,
+            ShopDesc = BaseLanguageStrings.Gamorga_Map_Desc,
+            Sprite = BaseAtlasSprites.Gamorga_Map
+        }
+    };
+
     public static Item Grand_Gate_Map => new PDBoolItem
     {
         Name = ItemNames.Grand_Gate_Map,
@@ -110,6 +136,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Grand_Gate_Map
         }
     };
+
     public static Item Greymoor_Map => new PDBoolItem
     {
         Name = ItemNames.Greymoor_Map,
@@ -121,6 +148,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Greymoor_Map
         }
     };
+
     public static Item High_Halls_Map => new PDBoolItem
     {
         Name = ItemNames.High_Halls_Map,
@@ -132,6 +160,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.High_Halls_Map
         }
     };
+
     public static Item Hunter_s_March_Map => new PDBoolItem
     {
         Name = ItemNames.Hunter_s_March_Map,
@@ -143,6 +172,19 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Hunter_s_March_Map
         }
     };
+
+    public static Item Island_Maps => new PDBoolItem
+    {
+        Name = ItemNames.Island_Maps,
+        BoolName = nameof(PlayerData.HasBaySeaMap),
+        UIDef = new MsgUIDef
+        {
+            Name = BaseLanguageStrings.Island_Maps_Name,
+            ShopDesc = BaseLanguageStrings.Island_Maps_Desc,
+            Sprite = BaseAtlasSprites.Island_Maps
+        }
+    };
+
     public static Item Memorium_Map => new PDBoolItem
     {
         Name = ItemNames.Memorium_Map,
@@ -154,6 +196,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Memorium_Map
         }
     };
+
     public static Item Mosslands_Map => new PDBoolItem
     {
         Name = ItemNames.Mosslands_Map,
@@ -165,6 +208,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Mosslands_Map
         }
     };
+
     public static Item Mount_Fay_Map => new PDBoolItem
     {
         Name = ItemNames.Mount_Fay_Map,
@@ -176,6 +220,19 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Mount_Fay_Map
         }
     };
+
+    public static Item Pharloom_Bay_Map => new PDBoolItem
+    {
+        Name = ItemNames.Pharloom_Bay_Map,
+        BoolName = nameof(PlayerData.HasBayTownMap),
+        UIDef = new MsgUIDef
+        {
+            Name = BaseLanguageStrings.Pharloom_Bay_Map_Name,
+            ShopDesc = BaseLanguageStrings.Pharloom_Bay_Map_Desc,
+            Sprite = BaseAtlasSprites.Pharloom_Bay_Map
+        }
+    };
+
     public static Item Putrified_Ducts_Map => new PDBoolItem
     {
         Name = ItemNames.Putrified_Ducts_Map,
@@ -187,6 +244,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Putrified_Ducts_Map
         }
     };
+
     public static Item Sands_of_Karak_Map => new PDBoolItem
     {
         Name = ItemNames.Sands_of_Karak_Map,
@@ -198,6 +256,19 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Sands_of_Karak_Map
         }
     };
+
+    public static Item Scourer_s_Fort_Map => new PDBoolItem
+    {
+        Name = ItemNames.Scourer_s_Fort_Map,
+        BoolName = nameof(PlayerData.HasBayFortMap),
+        UIDef = new MsgUIDef
+        {
+            Name = BaseLanguageStrings.Scourer_s_Fort_Map_Name,
+            ShopDesc = BaseLanguageStrings.Scourer_s_Fort_Map_Desc,
+            Sprite = BaseAtlasSprites.Scourer_s_Fort_Map
+        }
+    };
+
     public static Item Shellwood_Map => new PDBoolItem
     {
         Name = ItemNames.Shellwood_Map,
@@ -209,6 +280,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Shellwood_Map
         }
     };
+
     public static Item Sinner_s_Road_Map => new PDBoolItem
     {
         Name = ItemNames.Sinner_s_Road_Map,
@@ -220,6 +292,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Sinner_s_Road_Map
         }
     };
+
     public static Item The_Abyss_Map => new PDBoolItem
     {
         Name = ItemNames.The_Abyss_Map,
@@ -231,6 +304,19 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.The_Abyss_Map
         }
     };
+
+    public static Item The_Dauntilus_Map => new PDBoolItem
+    {
+        Name = ItemNames.The_Dauntilus_Map,
+        BoolName = nameof(PlayerData.HasBayGalleonMap),
+        UIDef = new MsgUIDef
+        {
+            Name = BaseLanguageStrings.The_Dauntilus_Map_Name,
+            ShopDesc = BaseLanguageStrings.The_Dauntilus_Map_Desc,
+            Sprite = BaseAtlasSprites.The_Dauntilus_Map
+        }
+    };
+
     public static Item The_Marrow_Map => new PDBoolItem
     {
         Name = ItemNames.The_Marrow_Map,
@@ -242,6 +328,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.The_Marrow_Map
         }
     };
+
     public static Item The_Slab_Map => new PDBoolItem
     {
         Name = ItemNames.The_Slab_Map,
@@ -253,6 +340,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.The_Slab_Map
         }
     };
+
     public static Item Underworks_Map => new PDBoolItem
     {
         Name = ItemNames.Underworks_Map,
@@ -264,6 +352,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Underworks_Map
         }
     };
+
     public static Item Verdania_Map => new PDBoolItem
     {
         Name = ItemNames.Verdania_Map,
@@ -275,6 +364,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Verdania_Map
         }
     };
+
     public static Item Weavenest_Alta_Map => new PDBoolItem
     {
         Name = ItemNames.Weavenest_Alta_Map,
@@ -286,6 +376,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Weavenest_Alta_Map
         }
     };
+
     public static Item Whispering_Vaults_Map => new PDBoolItem
     {
         Name = ItemNames.Whispering_Vaults_Map,
@@ -297,6 +388,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Whispering_Vaults_Map
         }
     };
+
     public static Item Whiteward_Map => new PDBoolItem
     {
         Name = ItemNames.Whiteward_Map,
@@ -308,6 +400,7 @@ internal static partial class BaseItemList
             Sprite = BaseAtlasSprites.Whiteward_Map
         }
     };
+
     public static Item Wormways_Map => new PDBoolItem
     {
         Name = ItemNames.Wormways_Map,
