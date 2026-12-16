@@ -118,6 +118,19 @@ internal static partial class BaseItemList
         UIDef = GetBellwayUIDef(BaseLanguageStrings.Fast_Travel__STATION_NAME_AQUEDUCT),
     };
 
+    // Seaswimmer
+    public static Item Seaswimmer => new PDBoolItem()
+    {
+        Name = ItemNames.Seaswimmer,
+        BoolName = nameof(PlayerData.UnlockedBaySubmersible),
+        UIDef = new MsgUIDef
+        {
+            Name = BaseLanguageStrings.Fast_Travel__SEASWIMMER,
+            ShopDesc = null!,
+            Sprite = BaseAtlasSprites.Seaswimmer
+        }
+    };
+
     // Ventrica
     public static Item Ventrica__Terminus => new PDBoolItem()
     {

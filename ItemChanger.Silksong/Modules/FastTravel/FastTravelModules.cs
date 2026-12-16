@@ -15,6 +15,13 @@ public static class FastTravelModules
         mods.Add<BellEaterBypassModule>();
     }
 
+    public static void CreateSeafarerModules(this ModuleCollection mods)
+    {
+        mods.Add<CustomFastTravelLocationsModule<BaySubTravelLocations>>();
+        mods.Add<FullMapDisplayModule<BaySubTravelLocations>>();
+        mods.Add(FastTravelSourceModule.SeafarerType);
+    }
+
     public static void CreateVentricaModules(this ModuleCollection mods)
     {
         mods.Add<FullMapDisplayModule<TubeTravelLocations>>();
