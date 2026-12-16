@@ -34,6 +34,7 @@ public partial class SilksongHost : ItemChangerHost
 
     public override IEnumerable<Module> BuildDefaultModules() =>
     [
+        new BayTravelConsistencyModule(),
         BossKillsCounterModule.CreateDefault(),
         new ChapelDoorObstacleModule(),
         new ConsistentRandomnessModule(),
