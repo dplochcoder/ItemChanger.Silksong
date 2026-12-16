@@ -77,6 +77,20 @@ internal static partial class BaseLanguageStrings
     public static LanguageString Whiteward_Map_Name => new("Inspect", "WARD_MAP_GET_MSG");
     public static LanguageString Whiteward_Map_Desc => new("Inspect", "CITADEL_MAP_PROMPT");
 
+    // Sea of Sorrow maps
+    public static LanguageString Drowned_Depths_Map_Name => new("Bay", "KELP_MAP_GET_MSG");
+    public static LanguageString Drowned_Depths_Map_Desc => new("Bay", "KELP_CAVE_MAP");
+    public static LanguageString Gamorga_Map_Name => new("Bay", "BLUE_ISLAND_MAP_GET_MSG");
+    public static LanguageString Gamorga_Map_Desc => new("Bay", "BLUE_ISLAND_INSPECT_MAP");
+    public static LanguageString Island_Maps_Name => new("Bay", "MAPPER_ITEM_MAP_UNDERSEA_NAME");
+    public static LanguageString Island_Maps_Desc => new("Bay", "MAPPER_ITEM_MAP_UNDERSEA_DESC");
+    public static LanguageString Pharloom_Bay_Map_Name => new("Bay", "MAPPER_ITEM_MAP_BAYTOWN_NAME");
+    public static LanguageString Pharloom_Bay_Map_Desc => new("Bay", "MAPPER_ITEM_MAP_BAYTOWN_DESC");
+    public static LanguageString Scourer_s_Fort_Map_Name => new("Bay", "FORT_MAP_GET_MSG");
+    public static LanguageString Scourer_s_Fort_Map_Desc => new("Bay", "FORT_INSPECT_MAP");
+    public static LanguageString The_Dauntilus_Map_Name => new("Bay", "GALLEON_MAP_GET_MSG");
+    public static LanguageString The_Dauntilus_Map_Desc => new("Bay", "GALLEON_MAP_INSPECT");
+
     //map markers
     public static LanguageString Bronze_Marker_Name => new("Wanderers", "MAPPER_ITEM_MARKER_E_NAME");
     public static LanguageString Bronze_Marker_Desc => new("Wanderers", "MAPPER_ITEM_MARKER_E_DESC");

@@ -31,6 +31,10 @@ internal static partial class BaseItemList
         name: ItemNames.Pale_Rosary_Necklace,
         id: "Rosary_Set_Huge_White",
         type: BaseGameSavedItem.ItemType.CollectableItem);
+    public static Item Pearl_Cluster => ItemChangerSavedItem.Create(
+        name: ItemNames.Pearl_Cluster,
+        id: "Rosary_Set_Huge_Pearl",
+        type: BaseGameSavedItem.ItemType.CollectableItem);
     public static Item Pristine_Core => ItemChangerSavedItem.Create(
         name: ItemNames.Pristine_Core,
         id: "Pristine Core",

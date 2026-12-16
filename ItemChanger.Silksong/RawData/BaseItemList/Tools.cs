@@ -1,6 +1,8 @@
 ﻿using ItemChanger.Items;
 using ItemChanger.Silksong.Items;
 using ItemChanger.Silksong.Serialization;
+using ItemChanger.Silksong.UIDefs;
+using ItemChanger.Tags;
 
 namespace ItemChanger.Silksong.RawData;
 
@@ -39,6 +41,35 @@ internal static partial class BaseItemList
         name: ItemNames.Flintslate,
         id: "Flintstone",
         type: BaseGameSavedItem.ItemType.ToolItem);
+    public static Item Lava_Lure => new PDBoolItem
+    {
+        Name = ItemNames.Lava_Lure,
+        BoolName = nameof(PlayerData.hasLavaLure),
+        UIDef = new MsgUIDef
+        {
+            Name = BaseLanguageStrings.Lava_Lure_Name,
+            ShopDesc = null!,
+            Sprite = BaseAtlasSprites.Lava_Lure
+        },
+        Tags = [new ItemChainTag { Predecessor = ItemNames.Linecaster_And_Lure, Successor = ItemNames.Lifeblood_Lure }]
+    };
+    public static Item Lifeblood_Lure => new PDBoolItem
+    {
+        Name = ItemNames.Lifeblood_Lure,
+        BoolName = nameof(PlayerData.HasLocketLure),
+        UIDef = new MsgUIDef
+        {
+            Name = BaseLanguageStrings.Lifeblood_Lure_Name,
+            ShopDesc = null!,
+            Sprite = BaseAtlasSprites.Lifeblood_Lure
+        },
+        Tags = [new ItemChainTag { Predecessor = ItemNames.Lava_Lure }]
+    };
+    public static Item Linecaster_And_Lure => ItemChangerSavedItem.Create(
+        name: ItemNames.Linecaster_And_Lure,
+        id: "Linecaster",
+        type: BaseGameSavedItem.ItemType.ToolItem)
+        .WithTag(new ItemChainTag { Successor = ItemNames.Lava_Lure });
     public static Item Longpin => ItemChangerSavedItem.Create(
         name: ItemNames.Longpin,
         id: "Harpoon",
@@ -58,6 +89,10 @@ internal static partial class BaseItemList
     public static Item Rosary_Cannon => ItemChangerSavedItem.Create(
         name: ItemNames.Rosary_Cannon,
         id: "Rosary Cannon",
+        type: BaseGameSavedItem.ItemType.ToolItem);
+    public static Item Saltpillo => ItemChangerSavedItem.Create(
+        name: ItemNames.Saltpillo,
+        id: "Dustpilo",
         type: BaseGameSavedItem.ItemType.ToolItem);
     public static Item Silkshot__Forge_Daughter => ItemChangerSavedItem.Create(
         name: ItemNames.Silkshot__Forge_Daughter,
@@ -110,6 +145,10 @@ internal static partial class BaseItemList
         name: ItemNames.Claw_Mirrors,
         id: "Dazzle Bind Upgraded",
         type: BaseGameSavedItem.ItemType.ToolItem);
+    public static Item Deep_Pearl => ItemChangerSavedItem.Create(
+        name: ItemNames.Deep_Pearl,
+        id: "Deep Pearl",
+        type: BaseGameSavedItem.ItemType.ToolItem);
     public static Item Druid_s_Eye => ItemChangerSavedItem.Create(
         name: ItemNames.Druid_s_Eye,
         id: "Mosscreep Tool 1",
@@ -161,6 +200,10 @@ internal static partial class BaseItemList
     public static Item Reserve_Bind => ItemChangerSavedItem.Create(
         name: ItemNames.Reserve_Bind,
         id: "Reserve Bind",
+        type: BaseGameSavedItem.ItemType.ToolItem);
+    public static Item Salt_Satchel => ItemChangerSavedItem.Create(
+        name: ItemNames.Salt_Satchel,
+        id: "Salt Satchel",
         type: BaseGameSavedItem.ItemType.ToolItem);
     public static Item Sawtooth_Circlet => ItemChangerSavedItem.Create(
         name: ItemNames.Sawtooth_Circlet,
@@ -244,6 +287,10 @@ internal static partial class BaseItemList
     public static Item Thief_s_Mark => ItemChangerSavedItem.Create(
         name: ItemNames.Thief_s_Mark,
         id: "Thief Charm",
+        type: BaseGameSavedItem.ItemType.ToolItem);
+    public static Item Trextant => ItemChangerSavedItem.Create(
+        name: ItemNames.Trextant,
+        id: "Treasure Tracker",
         type: BaseGameSavedItem.ItemType.ToolItem);
     public static Item Weighted_Belt => ItemChangerSavedItem.Create(
         name: ItemNames.Weighted_Belt,

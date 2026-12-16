@@ -25,6 +25,7 @@ public class CrestSlotUnlockItem : Item
             "Witch" => BaseLanguageStrings.Crest_of_Witch_Name,
             "Toolmaster" => BaseLanguageStrings.Crest_of_Architect_Name,
             "Spell" => BaseLanguageStrings.Crest_of_Shaman_Name,
+            "Seafarer" => BaseLanguageStrings.Crest_of_Seafarer_Name,
             _ => throw new NotSupportedException()
         };
 

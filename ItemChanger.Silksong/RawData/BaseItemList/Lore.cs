@@ -163,4 +163,37 @@ internal static partial class BaseItemList
 
     public static Item Lore_Tablet__Weavenest_Atla_East
         => CreateLoreItem(ItemNames.Lore_Tablet__Weavenest_Atla_East, "Inspect", "WEAVE_ARCHIVE_RIGHT");
+
+    public static Item Lore_Tablet__Drowned_Depths
+        => CreateLoreItem(ItemNames.Lore_Tablet__Drowned_Depths, "Bay", "KELP_CAVES_CAPTAIN_LOG");
+
+    public static Item Lore_Tablet__Gamorga_12_Tides
+        => CreateLoreItem(ItemNames.Lore_Tablet__Gamorga_12_Tides, "Bay", "LAB_SCREEN_SUMMIT");
+
+    public static Item Lore_Tablet__Gamorga_40_Tides
+        => CreateLoreItem(ItemNames.Lore_Tablet__Gamorga_40_Tides, "Bay", "LAB_SCREEN_TOP");
+
+    public static Item Lore_Tablet__Gamorga_90_Tides
+        => CreateLoreItem(ItemNames.Lore_Tablet__Gamorga_90_Tides, "Bay", "LAB_SCREEN_MID");
+
+    public static Item Lore_Tablet__Gamorga_500_Tides
+        => CreateLoreItem(ItemNames.Lore_Tablet__Gamorga_500_Tides, "Bay", "LAB_SCREEN_BOT");
+
+    public static Item Lore_Tablet__Saltbreak_Manor_Discovery
+        => CreateLoreItem(ItemNames.Lore_Tablet__Saltbreak_Manor_Discovery, "Bay", "MANSION_BASEMENT_FIRST_LAB");
+
+    public static Item Lore_Tablet__Saltbreak_Manor_Entrance_Inner
+        => CreateLoreItem(ItemNames.Lore_Tablet__Saltbreak_Manor_Entrance_Inner, "Bay", "BAY_ORDERS");
+
+    public static Item Lore_Tablet__Saltbreak_Manor_Entrance_Outer
+        => CreateLoreItem(ItemNames.Lore_Tablet__Saltbreak_Manor_Entrance_Outer, "Bay", "MANSION_ENTRANCE_PLAQUE");
+
+    public static Item Lore_Tablet__Scourer_s_Fort
+        => CreateLoreItem(ItemNames.Lore_Tablet__Scourer_s_Fort, "Bay", "FORT_INSPECT_BOARD");
+
+    public static Item Lore_Tablet__Sharpshoal_Reef
+        => CreateLoreItem(ItemNames.Lore_Tablet__Sharpshoal_Reef, "Bay", "PIRATES_WAY_NOTE");
+
+    public static Item Lore_Tablet__The_Dauntilus
+        => CreateLoreItem(ItemNames.Lore_Tablet__The_Dauntilus, "Bay", "FLAGSHIP_CAPTAIN_NOTE");
 }

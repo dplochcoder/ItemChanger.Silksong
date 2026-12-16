@@ -85,9 +85,17 @@ internal static partial class BaseItemList
         name: ItemNames.Architect_s_Key,
         id: "Architect Key",
         type: BaseGameSavedItem.ItemType.CollectableItem);
+    public static Item Bedchamber_Key => ItemChangerSavedItem.Create(
+        name: ItemNames.Bedchamber_Key,
+        id: "Mansion Bedroom Key",
+        type: BaseGameSavedItem.ItemType.CollectableItem);
     public static Item Bellhome_Key => ItemChangerSavedItem.Create(
         name: ItemNames.Bellhome_Key,
         id: "Belltown House Key",
+        type: BaseGameSavedItem.ItemType.CollectableItem);
+    public static Item Brig_Key => ItemChangerSavedItem.Create(
+        name: ItemNames.Brig_Key,
+        id: "Fort Cell Key",
         type: BaseGameSavedItem.ItemType.CollectableItem);
     public static Item Craw_Summons => ItemChangerSavedItem.Create(
         name: ItemNames.Craw_Summons,
@@ -112,6 +120,10 @@ internal static partial class BaseItemList
         id: "Slab Key",
         type: BaseGameSavedItem.ItemType.CollectableItem,
         playerDataBoolName: nameof(PlayerData.HasSlabKeyA));
+    public static Item Researcher_s_Key => ItemChangerSavedItem.Create(
+        name: ItemNames.Researcher_s_Key,
+        id: "Bay Island Lab Key",
+        type: BaseGameSavedItem.ItemType.CollectableItem);
     public static Item Simple_Key => ItemChangerSavedItem.Create(
         name: ItemNames.Simple_Key,
         id: "Simple Key",
