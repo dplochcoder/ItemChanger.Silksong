@@ -75,8 +75,10 @@ public static class FastTravelSourceModule
 {
     // Unity doesn't let us add generic components so we need concrete subclasses
     private class BellwayLocker : LocationLocker<FastTravelLocations> { }
+    private class SeaswimmerLocker : LocationLocker<BaySubTravelLocations> { }
     private class VentricaLocker : LocationLocker<TubeTravelLocations> { }
 
     public static Type BellwayType => typeof(FastTravelSourceModule<FastTravelLocations, BellwayLocker>);
+    public static Type SeaswimmerType => typeof(FastTravelSourceModule<BaySubTravelLocations, SeaswimmerLocker>);
     public static Type VentricaType => typeof(FastTravelSourceModule<TubeTravelLocations, VentricaLocker>);
 }

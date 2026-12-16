@@ -1,4 +1,8 @@
 {
+  "BAY_SUMMONING_BELL": {
+    "SceneName": "Bay_Island_Test",
+    "ObjPath": "airship states/pre/Chime Sequence/pirate_chime_pole"
+  },
   "FLEA_BARREL": {
     "SceneName": "Bone_East_05",
     "ObjPath": "Flea Rescue Barrel"
