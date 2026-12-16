@@ -81,6 +81,10 @@ internal static partial class BaseItemList
         name: ItemNames.Hunter_s_Memento,
         id: "Hunter Memento",
         type: BaseGameSavedItem.ItemType.CollectableItem);
+    public static Item Reeler_s_Memento => ItemChangerSavedItem.Create(
+        name: ItemNames.Reeler_s_Memento,
+        id: "Reelbug Memento",
+        type: BaseGameSavedItem.ItemType.CollectableItem);
     public static Item Sprintmaster_Memento => ItemChangerSavedItem.Create(
         name: ItemNames.Sprintmaster_Memento,
         id: "Sprintmaster Memento",

@@ -323,6 +323,18 @@ internal static partial class BaseItemList
         name: ItemNames.Crest_of_Reaper,
         id: "Reaper",
         nameKey: "CREST_REAPER_NAME");
+
+    public static Item Crest_of_Seafarer => ItemChangerSavedItem.CreateCrest(
+        name: ItemNames.Crest_of_Seafarer,
+        id: "Seafarer",
+        nameKey: "CREST_SEAFARER_NAME")
+        .WithTag(new ItemChainTag { Successor = ItemNames.Crest_of_Seafarer__Evolved });
+    public static Item Crest_of_Seafarer__Evolved => ItemChangerSavedItem.CreateCrest(
+        name: ItemNames.Crest_of_Seafarer__Evolved,
+        id: "Seafarer_v2",
+        nameKey: "CREST_SEAFARER_V2_NAME")
+        .WithTag(new ItemChainTag { Predecessor = ItemNames.Crest_of_Seafarer });
+
     public static Item Crest_of_Shaman => ItemChangerSavedItem.CreateCrest(
         name: ItemNames.Crest_of_Shaman,
         id: "Spell",

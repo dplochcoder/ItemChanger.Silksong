@@ -24,6 +24,8 @@ internal static partial class BaseLanguageStrings
     public static LanguageString Crest_of_Hunter__Upgrade_2_Desc => new("Tools", "CREST_HUNTER_UPGRADED_DESC");
     public static LanguageString Crest_of_Reaper_Name => new("Tools", "CREST_REAPER_NAME");
     public static LanguageString Crest_of_Reaper_Desc => new("Tools", "CREST_REAPER_DESC");
+    public static LanguageString Crest_of_Seafarer_Name => new("Tools", "CREST_SEAFARER_NAME");
+    public static LanguageString Crest_of_Seafarer_Desc => new("Tools", "CREST_SEAFARER_DESC");
     public static LanguageString Crest_of_Shaman_Name => new("Tools", "CREST_SPELL_NAME");
     public static LanguageString Crest_of_Shaman_Desc => new("Tools", "CREST_SPELL_DESC");
     public static LanguageString Crest_of_Wanderer_Name => new("Tools", "CREST_PILGRIM_NAME");

@@ -20,6 +20,8 @@ internal static partial class BaseLanguageStrings
     public static LanguageString Fast_Travel__STATION_NAME_SHADOW => new("Fast Travel", "STATION_NAME_SHADOW");
     public static LanguageString Fast_Travel__STATION_NAME_AQUEDUCT => new("Fast Travel", "STATION_NAME_AQUEDUCT");
 
+    public static LanguageString Fast_Travel__SEASWIMMER => new("Bay", "BAY_SUBMERSIBLE");
+
     public static LanguageString Fast_Travel__TUBE_NAME_HUB => new("Fast Travel", "TUBE_NAME_HUB");
     public static LanguageString Fast_Travel__TUBE_NAME_ARBORIUM => new("Fast Travel", "TUBE_NAME_ARBORIUM");
     public static LanguageString Fast_Travel__TUBE_NAME_HANG => new("Fast Travel", "TUBE_NAME_HANG");

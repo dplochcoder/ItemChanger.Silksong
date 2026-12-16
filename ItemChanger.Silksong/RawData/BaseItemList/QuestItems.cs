@@ -32,9 +32,25 @@ internal static partial class BaseItemList
         name: ItemNames.Grass_Doll,
         id: "Ant Trapper Item",
         type: BaseGameSavedItem.ItemType.CollectableItem);
+    public static Item Groll_Egg => ItemChangerSavedItem.Create(
+        name: ItemNames.Groll_Egg,
+        id: "Bay Gull Egg",
+        type: BaseGameSavedItem.ItemType.CollectableItem);
+    public static Item Groll_Feather => ItemChangerSavedItem.Create(
+        name: ItemNames.Groll_Feather,
+        id: "Giant Gull Remains",
+        type: BaseGameSavedItem.ItemType.CollectableItem);
     public static Item Horn_Fragment => ItemChangerSavedItem.Create(
         name: ItemNames.Horn_Fragment,
         id: "Beastfly Remains",
+        type: BaseGameSavedItem.ItemType.CollectableItem);
+    public static Item Lightning_Bulb => ItemChangerSavedItem.Create(
+        name: ItemNames.Lightning_Bulb,
+        id: "Bay Lightning Shield",
+        type: BaseGameSavedItem.ItemType.CollectableItem);
+    public static Item Lodestone => ItemChangerSavedItem.Create(
+        name: ItemNames.Lodestone,
+        id: "Bay Wayfinder Stone",
         type: BaseGameSavedItem.ItemType.CollectableItem);
     public static Item Mossberry => ItemChangerSavedItem.Create(
         name: ItemNames.Mossberry,
@@ -55,6 +71,10 @@ internal static partial class BaseItemList
     public static Item Ruined_Tool => ItemChangerSavedItem.Create(
         name: ItemNames.Ruined_Tool,
         id: "Broken SilkShot",
+        type: BaseGameSavedItem.ItemType.CollectableItem);
+    public static Item Squib_Jig => ItemChangerSavedItem.Create(
+        name: ItemNames.Squib_Jig,
+        id: "Fishing Hook",
         type: BaseGameSavedItem.ItemType.CollectableItem);
     public static Item Steel_Spines => ItemChangerSavedItem.Create(
         name: ItemNames.Steel_Spines,
