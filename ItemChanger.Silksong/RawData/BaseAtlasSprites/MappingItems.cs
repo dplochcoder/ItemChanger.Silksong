@@ -79,10 +79,20 @@ internal static partial class BaseAtlasSprites
         BundleName = "atlases_assets_assets/sprites/_atlases/inventory.spriteatlas",
         SpriteName = "Shop_map_icon__0006_docks"
     };
+    public static AtlasSprite Drowned_Depths_Map => new()
+    {
+        BundleName = "atlases_assets_assets/sprites/_atlases/inventory_patch.spriteatlas",
+        SpriteName = "Barnacle_Shop_0001_map_kelp_cave"
+    };
     public static AtlasSprite Far_Fields_Map => new()
     {
         BundleName = "atlases_assets_assets/sprites/_atlases/inventory.spriteatlas",
         SpriteName = "Shop_map_icon__0004_fields"
+    };
+    public static AtlasSprite Gamorga_Map => new()
+    {
+        BundleName = "atlases_assets_assets/sprites/_atlases/inventory_patch.spriteatlas",
+        SpriteName = "Shop_map_icon_bay_island_lab"
     };
     public static AtlasSprite Grand_Gate_Map => new()
     {
@@ -104,6 +114,11 @@ internal static partial class BaseAtlasSprites
         BundleName = "atlases_assets_assets/sprites/_atlases/inventory.spriteatlas",
         SpriteName = "Shop_map_icon__0000_hunters_march"
     };
+    public static AtlasSprite Island_Maps => new()
+    {
+        BundleName = "atlases_assets_assets/sprites/_atlases/inventory_patch.spriteatlas",
+        SpriteName = "Barnacle_Shop_0002_map_sea"
+    };
     public static AtlasSprite Memorium_Map => new()
     {
         BundleName = "atlases_assets_assets/sprites/_atlases/inventory.spriteatlas",
@@ -119,6 +134,11 @@ internal static partial class BaseAtlasSprites
         BundleName = "atlases_assets_assets/sprites/_atlases/inventory.spriteatlas",
         SpriteName = "Shop_map_icon__0008_generic_peak"
     };
+    public static AtlasSprite Pharloom_Bay_Map => new()
+    {
+        BundleName = "atlases_assets_assets/sprites/_atlases/inventory_patch.spriteatlas",
+        SpriteName = "Barnacle_Shop_0001_map_bay"
+    };
     public static AtlasSprite Putrified_Ducts_Map => new()
     {
         BundleName = "atlases_assets_assets/sprites/_atlases/inventory.spriteatlas",
@@ -128,6 +148,11 @@ internal static partial class BaseAtlasSprites
     {
         BundleName = "atlases_assets_assets/sprites/_atlases/inventory.spriteatlas",
         SpriteName = "Shop_map_icon__0008_coral_cave"
+    };
+    public static AtlasSprite Scourer_s_Fort_Map => new()
+    {
+        BundleName = "atlases_assets_assets/sprites/_atlases/inventory_patch.spriteatlas",
+        SpriteName = "Barnacle_Shop_0001_map_fort"
     };
     public static AtlasSprite Shellwood_Map => new()
     {
@@ -143,6 +168,11 @@ internal static partial class BaseAtlasSprites
     {
         BundleName = "atlases_assets_assets/sprites/_atlases/inventory.spriteatlas",
         SpriteName = "Shop_map_icon__weavehome"
+    };
+    public static AtlasSprite The_Dauntilus_Map => new()
+    {
+        BundleName = "atlases_assets_assets/sprites/_atlases/inventory_patch.spriteatlas",
+        SpriteName = "Barnacle_Shop_0001_map_dauntilus"
     };
     public static AtlasSprite The_Marrow_Map => new()
     {

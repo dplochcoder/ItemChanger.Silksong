@@ -18,6 +18,10 @@ internal static partial class BaseItemList
         name: ItemNames.Bone_Scroll__Lost_Pilgrim,
         id: "Bone Record Greymoor_flooded_corridor",
         type: BaseGameSavedItem.ItemType.CollectableRelic);
+    public static Item Bone_Scroll__Reeler => ItemChangerSavedItem.Create(
+        name: ItemNames.Bone_Scroll__Reeler,
+        id: "Bone Record Bay Fort",
+        type: BaseGameSavedItem.ItemType.CollectableRelic);
     public static Item Bone_Scroll__Singed_Pilgrim => ItemChangerSavedItem.Create(
         name: ItemNames.Bone_Scroll__Singed_Pilgrim,
         id: "Bone Record Bone_East_14",
@@ -34,6 +38,10 @@ internal static partial class BaseItemList
         name: ItemNames.Choral_Commandment__Light,
         id: "Seal Chit Silk Siphon",
         type: BaseGameSavedItem.ItemType.CollectableRelic);
+    public static Item Choral_Commandment__Plasmium_Surgeon => ItemChangerSavedItem.Create(
+        name: ItemNames.Choral_Commandment__Plasmium_Surgeon,
+        id: "Seal Chit Bay Mansion Basement",
+        type: BaseGameSavedItem.ItemType.CollectableRelic);
     public static Item Choral_Commandment__Surgeon => ItemChangerSavedItem.Create(
         name: ItemNames.Choral_Commandment__Surgeon,
         id: "Seal Chit Ward Corpse",
@@ -45,6 +53,10 @@ internal static partial class BaseItemList
     public static Item Psalm_Cylinder__Ascendence_Theme => ItemChangerSavedItem.Create(
         name: ItemNames.Psalm_Cylinder__Ascendence_Theme,
         id: "Psalm Cylinder Hang",
+        type: BaseGameSavedItem.ItemType.CollectableRelic);
+    public static Item Psalm_Cylinder__Bay => ItemChangerSavedItem.Create(
+        name: ItemNames.Psalm_Cylinder__Bay,
+        id: "Psalm Cylinder Bay Kelp Caves",
         type: BaseGameSavedItem.ItemType.CollectableRelic);
     public static Item Psalm_Cylinder__Choir_Voices => ItemChangerSavedItem.Create(
         name: ItemNames.Psalm_Cylinder__Choir_Voices,
